@@ -1,0 +1,60 @@
+{
+  "forwards": [
+    {
+      "name": "test-windows-api",
+      "server_port": 18080,
+      "target_host": "windows-host",
+      "target_port": 18080,
+      "enabled": true
+    },
+    {
+      "name": "gigastt",
+      "server_port": 19876,
+      "target_host": "windows-host",
+      "target_port": 9876,
+      "enabled": true
+    },
+    {
+      "name": "gigaam-gpu",
+      "server_port": 19877,
+      "target_host": "windows-host",
+      "target_port": 9877,
+      "enabled": true
+    },
+    {
+      "name": "gigastt-cpu-rnnt",
+      "server_port": 19878,
+      "target_host": "windows-host",
+      "target_port": 9878,
+      "enabled": true
+    },
+    {
+      "name": "gigastt-cuda-e2e",
+      "server_port": 19879,
+      "target_host": "127.0.0.1",
+      "target_port": 19879,
+      "enabled": true
+    },
+    {
+      "name": "singbox-pc-test",
+      "server_port": 19992,
+      "target_host": "windows-host",
+      "target_port": 19991,
+      "enabled": true
+    },
+    {
+      "name": "whisper-experiment",
+      "server_port": 19881,
+      "target_host": "windows-host",
+      "target_port": 19882,
+      "enabled": true
+    },
+    {
+      "name": "zonos3-mini",
+      "server_port": 19191,
+      "target_host": "127.0.0.1",
+      "target_port": 19191,
+      "enabled": true
+    }
+  ]
+}

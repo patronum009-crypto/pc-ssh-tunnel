@@ -23,3 +23,13 @@ helper tries to clear listeners on configured remote ports before reconnecting.
 Review port ownership before adding or reusing a port. Editing the JSON reloads
 the whole extra-forward connection and can briefly interrupt those services.
 The ZONOS3 API forward is `127.0.0.1:19191` on both ends.
+
+## OpenCode: remote PC access
+
+The [PC Remote skill](.opencode/skills/pc-remote-tunnel/SKILL.md) covers using
+the management tunnel **from the receiving server**. In OpenCode, open this
+checkout and load `@pc-remote-tunnel`. The skill's helper requires the WSL
+login (`PC_REMOTE_USER`), a local SSH identity file (`PC_REMOTE_KEY`), and a
+previously verified WSL host key in `known_hosts`. Keep deployment settings and
+keys outside Git. The helper only connects over IPv4 loopback and never starts
+the tunnel itself.
